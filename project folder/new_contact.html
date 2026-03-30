@@ -4,16 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Add Contact</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav>
-        <h2>Employee Manager</h2>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="new_contact.html">Add Contact</a></li>
-            <li><a href="view_contacts.html">View Contacts</a></li>
-        </ul>
-    </nav>
+       <nav>
+    <div class="nav-right">
+    <img src="images/icon.jpg" id="profile">
+  </div>
+  <h2>Employee Manager</h2>
+     <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="new_contact.html">Add Contact</a></li>
+    <li><a href="view_contacts.html">View Contacts</a></li>
+  </ul>
+       </nav>
     <div class="container">
         <h2>Add Employee</h2>
 
@@ -21,7 +25,7 @@
         <input type="email" id="email" placeholder="Email"><br><br>
         <input type="text" id="phone" placeholder="Phone"><br><br>
         <input type="text" id="dept" placeholder="Department"><br><br>
-        <input type="text" id="position" placeholder="Position"><br><br>
+        <input type="checkbox" id="position" placeholder="Position" value=""><br><br>
 
         <button onclick="addContact()">Save</button>
     </div>

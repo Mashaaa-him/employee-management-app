@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Contacts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="loadContacts()">
+     
+      <nav>
+    <div class="nav-right">
+    <img src="images/icon.jpg" id="profile">
+  </div>
+  <h2>Employee Manager</h2>
+     <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="new_contact.html">Add Contact</a></li>
+    <li><a href="view_contacts.html">View Contacts</a></li>
+  </ul>
+      </nav>
+    <div class="container">
+        <h2>Employee List</h2>
+        <table id="table">
+        <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Department</th>
+        <th>Position</th>
+        </tr>
+        </table>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
